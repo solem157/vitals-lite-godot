@@ -1,0 +1,13 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Only addons/vitals_lite (with its demo) goes into the Asset Library download
+/tests               export-ignore
+/tools               export-ignore
+/screenshots         export-ignore
+/.gitignore          export-ignore
+/.gitattributes      export-ignore
+/project.godot       export-ignore
+/README.md           export-ignore
+/LICENSE.md          export-ignore
+/icon-256.png        export-ignore

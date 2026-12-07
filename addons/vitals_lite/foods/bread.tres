@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="VitalsLiteFood" format=3]
+
+[ext_resource type="Script" path="res://addons/vitals_lite/vitals_lite_food.gd" id="1_ytmdr"]
+
+[resource]
+script = ExtResource("1_ytmdr")
+id = &"bread"
+display_name = "Bread"
+color = Color(0.95, 0.72, 0.4, 1)
+hunger = 30.0
+thirst = -5.0

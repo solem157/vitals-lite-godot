@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/vitals_lite/demo/demo_lite.gd" id="1_l5vh8"]
+[ext_resource type="Script" path="res://addons/vitals_lite/demo/demo_player_lite.gd" id="2_ouit0"]
+[ext_resource type="Script" path="res://addons/vitals_lite/vitals_lite.gd" id="3_jmfjw"]
+[ext_resource type="Script" path="res://addons/vitals_lite/demo/demo_pickup_lite.gd" id="4_tyub2"]
+[ext_resource type="Resource" path="res://addons/vitals_lite/foods/bread.tres" id="5_or1ar"]
+[ext_resource type="Resource" path="res://addons/vitals_lite/foods/water.tres" id="6_smb2e"]
+[ext_resource type="Resource" path="res://addons/vitals_lite/foods/apple.tres" id="7_al7l6"]
+[ext_resource type="Resource" path="res://addons/vitals_lite/foods/medkit.tres" id="8_kwvb5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_o356p"]
+radius = 16.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_np4k5"]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kh6ew"]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vqkj7"]
+radius = 14.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5o5as"]
+radius = 14.0
+
+[node name="DemoLite" type="Node2D" unique_id=1165518818]
+script = ExtResource("1_l5vh8")
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1036925703]
+position = Vector2(640, 380)
+motion_mode = 1
+script = ExtResource("2_ouit0")
+
+[node name="Shape" type="CollisionShape2D" parent="Player" unique_id=1881018939]
+shape = SubResource("CircleShape2D_o356p")
+
+[node name="Vitals" type="Node" parent="Player" unique_id=1105735019]
+script = ExtResource("3_jmfjw")
+health_regen = 0.5
+hunger_drain = 1.5
+thirst_drain = 2.5
+empty_damage = 4.0
+
+[node name="Pickups" type="Node2D" parent="." unique_id=794582646]
+
+[node name="Bread" type="Area2D" parent="Pickups" unique_id=1142903117]
+position = Vector2(360, 300)
+script = ExtResource("4_tyub2")
+food = ExtResource("5_or1ar")
+
+[node name="Shape" type="CollisionShape2D" parent="Pickups/Bread" unique_id=1799312445]
+shape = SubResource("CircleShape2D_np4k5")
+
+[node name="Water" type="Area2D" parent="Pickups" unique_id=1382775404]
+position = Vector2(920, 300)
+script = ExtResource("4_tyub2")
+food = ExtResource("6_smb2e")
+
+[node name="Shape" type="CollisionShape2D" parent="Pickups/Water" unique_id=1040741255]
+shape = SubResource("CircleShape2D_kh6ew")
+
+[node name="Apple" type="Area2D" parent="Pickups" unique_id=1985929061]
+position = Vector2(420, 520)
+script = ExtResource("4_tyub2")
+food = ExtResource("7_al7l6")
+
+[node name="Shape" type="CollisionShape2D" parent="Pickups/Apple" unique_id=544440151]
+shape = SubResource("CircleShape2D_vqkj7")
+
+[node name="Medkit" type="Area2D" parent="Pickups" unique_id=1405597249]
+position = Vector2(860, 520)
+script = ExtResource("4_tyub2")
+food = ExtResource("8_kwvb5")
+
+[node name="Shape" type="CollisionShape2D" parent="Pickups/Medkit" unique_id=599131189]
+shape = SubResource("CircleShape2D_5o5as")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=2125585498]

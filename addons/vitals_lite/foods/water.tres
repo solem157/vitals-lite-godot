@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="VitalsLiteFood" format=3]
+
+[ext_resource type="Script" path="res://addons/vitals_lite/vitals_lite_food.gd" id="1_bwpxr"]
+
+[resource]
+script = ExtResource("1_bwpxr")
+id = &"water"
+display_name = "Water"
+color = Color(0.35, 0.77, 1, 1)
+thirst = 40.0
