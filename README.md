@@ -1,5 +1,7 @@
 # Vitals Lite – Health, Hunger & Thirst for Godot 4
 
+<p align="center"><img src="screenshots/cover.png" width="420" alt="Vitals Lite"></p>
+
 Free, MIT-licensed survival needs for any character, in 2D or 3D.
 Add one node and your player gets hungry, thirsty and hurt.
 
@@ -9,6 +11,8 @@ temperature, your own custom vitals (sanity, oxygen...), status effects
 climate zones (snow, desert, campfire), sprint and gear modifiers, a ready
 HUD and save/load:
 **https://kodogeek.itch.io/vitals-survival-kit**
+
+![Vitals Lite vs Vitals full](screenshots/lite-vs-full.png)
 
 ## Features
 - Health, Hunger and Thirst, each with its own maximum and speed.
@@ -22,6 +26,12 @@ HUD and save/load:
 - Signals: `vital_changed`, `vital_depleted`, `consumed`, `died`, `revived`.
 - Pure GDScript, no autoloads, no dependencies. Godot 4.4+ (tested on
   4.4.1 and 4.7.2).
+
+## Screenshots
+
+![Hunger](screenshots/01-hungry.png)
+![Thirst empty](screenshots/02-dehydrated.png)
+![Died](screenshots/03-died.png)
 
 ## Quick start
 1. Copy `addons/vitals_lite` into your project (or install it from the
